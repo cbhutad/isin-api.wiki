@@ -23,3 +23,13 @@ This folder contains the csv file downloaded and stored as `isin.csv` to be read
 ## db
 
 This folder will contain the database file (`.db` extension file) which can be converted to `.sql` file to be exported
+
+## sql
+
+This folder will contains `.sql` format file.
+
+Post the execution of setup.js (This will take time depending on the number of records to be read and inserted) we can convert the sqlite3 database file to .sql file format using the given below command
+
+```
+sqlite3 isin.db .dump > ../sql/isin.sql
+```
