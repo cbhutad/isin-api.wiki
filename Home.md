@@ -7,5 +7,8 @@ Following tools are used for implementation
 - [Cloudflare D1](https://developers.cloudflare.com/d1/)
 - [SQLite](https://sqlite.org/)
 
+Javascript Framework
+- [Hono.js](https://hono.dev/)
+
 
 
