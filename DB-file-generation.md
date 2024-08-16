@@ -33,3 +33,7 @@ Post the execution of setup.js (This will take time depending on the number of r
 ```
 sqlite3 <path to db folder>/isin.db .dump > ../sql/isin.sql
 ```
+
+### References
+
+- [Export data to sql file for D1](https://developers.cloudflare.com/d1/build-with-d1/import-export-data/#convert-sqlite-database-files)
