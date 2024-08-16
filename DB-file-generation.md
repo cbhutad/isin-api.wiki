@@ -31,5 +31,5 @@ This folder will contains `.sql` format file.
 Post the execution of setup.js (This will take time depending on the number of records to be read and inserted) we can convert the sqlite3 database file to .sql file format using the given below command
 
 ```
-sqlite3 isin.db .dump > ../sql/isin.sql
+sqlite3 <path to db folder>/isin.db .dump > ../sql/isin.sql
 ```
