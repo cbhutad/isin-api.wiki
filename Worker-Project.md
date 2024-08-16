@@ -1,0 +1,1 @@
+The Cloudflare worker project is a simple hello-world worker modified to create and generate REST endpoints.  
